@@ -1,7 +1,6 @@
 
 import React from 'react';
 import { ThemeProvider } from '@/contexts/ThemeContext';
-import ThemeToggle from '@/components/ThemeToggle';
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
@@ -15,7 +14,6 @@ const Index = () => {
   return (
     <ThemeProvider>
       <div className="min-h-screen bg-background text-foreground">
-        <ThemeToggle />
         <Navbar />
         <Hero />
         <About />
