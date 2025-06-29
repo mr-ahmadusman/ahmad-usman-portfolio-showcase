@@ -26,11 +26,11 @@ const Hero = () => {
           {/* Left Side - Profile Photo */}
           <div className="flex justify-center lg:justify-center animate-fade-in-up order-2 lg:order-1">
             <div className="relative">
-              <div className="w-80 h-80 lg:w-96 lg:h-96 xl:w-[28rem] xl:h-[28rem] mx-auto rounded-full bg-gradient-to-br from-primary to-purple-600 p-1 animate-glow">
+              <div className="w-80 h-80 lg:w-96 lg:h-96 xl:w-[28rem] xl:h-[28rem] mx-auto bg-gradient-to-br from-primary to-purple-600 p-1 animate-glow">
                 <img
                   src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face"
                   alt="Ahmad Usman"
-                  className="w-full h-full rounded-full object-cover animate-float"
+                  className="w-full h-full object-cover animate-float"
                 />
               </div>
               <div className="absolute -bottom-4 -right-4 w-16 h-16 lg:w-20 lg:h-20 bg-green-500 rounded-full border-4 border-background flex items-center justify-center animate-pulse">
@@ -42,16 +42,16 @@ const Hero = () => {
           {/* Right Side - Content */}
           <div className="text-center lg:text-left animate-fade-in-up order-1 lg:order-2" style={{ animationDelay: '0.3s' }}>
             {/* Name with Typing Animation */}
-            <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-bold mb-6 font-poppins min-h-[1.2em]">
+            <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 font-poppins min-h-[1.2em] whitespace-nowrap">
               <TypeWriter 
                 text="Ahmad Usman" 
-                speed={150}
+                speed={4000}
                 className="text-gradient"
               />
             </h1>
             
             <h2 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-semibold mb-8 text-muted-foreground">
-              Web Developer & Computer Science Student
+              Web Developer
             </h2>
 
             {/* Description */}
